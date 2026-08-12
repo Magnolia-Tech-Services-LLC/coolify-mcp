@@ -90,7 +90,6 @@ export const TOOLS: ToolDef[] = [
         dry_run: { type: "boolean", description: "If true, show preview without performing the action (create, update, delete)." },
         instance: { type: "string", description: "Coolify instance name (omit for the default)." },
       },
-      additionalProperties: true,
     },
     handler: manageScheduledTasksHandler,
     tier: "api",

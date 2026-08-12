@@ -564,7 +564,6 @@ describe("create_resource", () => {
       expect.arrayContaining(["nixpacks", "static", "dockerfile", "dockercompose"]),
     );
     expect(schema.properties?.fields?.type).toBe("object");
-    expect(schema.properties?.fields?.additionalProperties).toBe(true);
     expect(schema.properties?.fields_json?.type).toBe("string");
   });
 
@@ -881,7 +880,6 @@ describe("update_resource", () => {
     const fields = schema.properties?.fields;
     expect(fields).toBeDefined();
     expect(fields?.type).toBe("object");
-    expect(fields?.additionalProperties).toBe(true);
     expect(schema.properties?.fields_json?.type).toBe("string");
     expect(schema.properties?.confirm?.type).toBe("boolean");
     expect(schema.properties?.dry_run?.type).toBe("boolean");
@@ -1355,7 +1353,6 @@ describe("manage_storage", () => {
       properties?: Record<string, { type?: string; additionalProperties?: boolean }>;
     };
     expect(schema.properties?.fields?.type).toBe("object");
-    expect(schema.properties?.fields?.additionalProperties).toBe(true);
     expect(schema.properties?.fields_json?.type).toBe("string");
   });
 
@@ -1495,7 +1492,6 @@ describe("manage_backups", () => {
       properties?: Record<string, { type?: string; additionalProperties?: boolean }>;
     };
     expect(schema.properties?.fields?.type).toBe("object");
-    expect(schema.properties?.fields?.additionalProperties).toBe(true);
     expect(schema.properties?.fields_json?.type).toBe("string");
   });
 

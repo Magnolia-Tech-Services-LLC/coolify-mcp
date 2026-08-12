@@ -99,7 +99,6 @@ export const TOOLS: ToolDef[] = [
         dry_run: { type: "boolean" },
         instance: { type: "string", description: "Coolify instance name (omit for the default)." },
       },
-      additionalProperties: true,
     },
     handler: manageBackupsHandler,
     tier: "api",

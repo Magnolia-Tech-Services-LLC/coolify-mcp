@@ -93,6 +93,9 @@ export function bodyWithout(args: Record<string, unknown>, ...keys: string[]): R
  * and the named discriminators) still work on permissive clients; the pass-through
  * wins on a key conflict. Returns an invalid_input ToolResult when the pass-through
  * is malformed — discriminate with `"body" in r`.
+ * 
+ * Note: We omit additionalProperties from the `fields` schema property (neither true
+ * nor false) for admin-safe discovery — some MCP clients reject schemas with that key.
  */
 export function buildFieldsBody(
   args: Record<string, unknown>,
@@ -135,7 +138,6 @@ export function fieldsPassthroughProps(what: string): Record<string, unknown> {
     fields: {
       type: "object",
       description: `${what}, sent verbatim as the request body — any field the Coolify endpoint accepts is allowed.`,
-      additionalProperties: true,
     },
     fields_json: {
       type: "string",
