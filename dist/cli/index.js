@@ -40833,8 +40833,7 @@ function fieldsPassthroughProps(what) {
   return {
     fields: {
       type: "object",
-      description: `${what}, sent verbatim as the request body \u2014 any field the Coolify endpoint accepts is allowed.`,
-      additionalProperties: true
+      description: `${what}, sent verbatim as the request body \u2014 any field the Coolify endpoint accepts is allowed.`
     },
     fields_json: {
       type: "string",
@@ -41173,8 +41172,7 @@ var init_resources = __esm({
               description: "If true, show what would be created without performing the action."
             },
             instance: { type: "string", description: "Coolify instance name (omit for the default)." }
-          },
-          additionalProperties: true
+          }
         },
         handler: createResourceHandler,
         tier: "api"
@@ -41198,8 +41196,7 @@ var init_resources = __esm({
               description: "If true, preview which fields would be updated without performing the action."
             },
             instance: { type: "string", description: "Coolify instance name (omit for the default)." }
-          },
-          additionalProperties: true
+          }
         },
         handler: updateResourceHandler,
         tier: "api"
@@ -41329,8 +41326,7 @@ var init_storage = __esm({
             confirm: { type: "boolean", description: "Required for delete." },
             dry_run: { type: "boolean" },
             instance: { type: "string", description: "Coolify instance name (omit for the default)." }
-          },
-          additionalProperties: true
+          }
         },
         handler: manageStorageHandler,
         tier: "api"
@@ -41431,8 +41427,7 @@ var init_backups = __esm({
             confirm: { type: "boolean", description: "Required for delete and delete_execution." },
             dry_run: { type: "boolean" },
             instance: { type: "string", description: "Coolify instance name (omit for the default)." }
-          },
-          additionalProperties: true
+          }
         },
         handler: manageBackupsHandler,
         tier: "api"
@@ -41525,8 +41520,7 @@ var init_scheduled_tasks = __esm({
             confirm: { type: "boolean", description: "Required for create, update, and delete." },
             dry_run: { type: "boolean", description: "If true, show preview without performing the action (create, update, delete)." },
             instance: { type: "string", description: "Coolify instance name (omit for the default)." }
-          },
-          additionalProperties: true
+          }
         },
         handler: manageScheduledTasksHandler,
         tier: "api"
